@@ -1,5 +1,6 @@
 ### Hi, I'm Aleks 👋
-I'm a Java developer with a strong foundation in Java and experience with Spring for web application development.
+Software engineer with a solid background in Java, Spring web development, and Guidewire PolicyCenter. 
+Beyond my core stack, I’ve worked with Python, JavaScript, and modern AI technologies.
 <!--
 **aleksdenni/aleksdenni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
